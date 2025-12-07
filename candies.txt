@@ -1,0 +1,11 @@
+Glacial Gulp|Boosts player's stamina by 15 units|stamina|15|magical|12
+Fortune Fennel|Decreases opponents stamina by 5 units (mild)|stamina|-5|poison|12
+Emerald Embrace|Forms a gummy barrier on a chosen tile and opponent loses 3 turns|turns|-3|gummy|25
+Blazing Berry|Boosts player's stamina by 10 units|stamina|10|magical|18
+Sticky Strudel|Forms a gummy barrier on a chosen tile and opponent loses 2 turns|turns|-2|gummy|18
+Acidic Apple|Decreases opponents stamina by 10 units(moderate)|stamina|-10|poison|18
+Marshmallow Missile|Protects against moderate poison candy|other|1|immunity|12
+Enchanted Eclair|Boosts player's stamina by 25 units|stamina|25|magical|35
+Shimmering Shamrock|Protects against moderate and strong poison candies|other|2|immunity|22
+Bitter Blackberry|Decreases opponents stamina by 15 units(strong)|stamina|-15|poison|30
+Golden Gumdrops|Boosts player's gold by 5 units|gold|5|treasure|20

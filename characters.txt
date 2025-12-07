@@ -1,0 +1,4 @@
+Toffee_Todd|200|25|Glacial Gulp,Bitter Blackberry,Marshmallow Missile,Golden Gumdrops,Fortune Fennel
+JellyBean_Jane|100|55|Breezy Butterscotch,Fortune Fennel,Sticky Strudel,Blazing Berry
+Minty_Martha|150|35|Acidic Apple,Blazing Berry,Shimmering Shamrock,Enchanted Eclair
+Gummy_Gary|90|25|Emerald Embrace,Golden Gumdrops,Sticky Strudel,Marshmallow Missile,Fortune Fennel,Shimmering Shamrock
